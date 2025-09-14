@@ -1,5 +1,5 @@
 {
-  "name": "idurar-erp-crm",
+  "name": "bluewitcher-crm",
   "version": "4.1.0",
   "engines": {
     "npm": "10.2.4",
@@ -42,14 +42,14 @@
     "transliteration": "^2.3.5"
   },
   "devDependencies": {
-    "nodemon": "3.0.1"
+    "nodemon": "^3.1.10"
   },
   "_moduleAliases": {
     "@": "src"
   },
   "main": "server.js",
-  "author": "IDURAR",
-  "email": "hello@idurarapp.com",
+  "author": "BusinessWise Pro",
+  "email": "support@businesswisepro.com",
   "license": "Fair-code License",
   "repository": {
     "type": "git",

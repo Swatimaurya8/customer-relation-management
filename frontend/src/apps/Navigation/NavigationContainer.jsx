@@ -127,51 +127,55 @@ function Sidebar({ collapsible, isMobile = false }) {
       collapsible={collapsible}
       collapsed={collapsible ? isNavMenuClose : collapsible}
       onCollapse={onCollapse}
-      className="navigation"
+      className="navigation sidebar-interactive"
       width={256}
       style={{
         overflow: 'auto',
         height: '100vh',
-
+        background: 'var(--glass-bg)',
+        backdropFilter: 'blur(20px)',
+        border: '1px solid var(--glass-border)',
+        boxShadow: 'var(--glass-shadow)',
         position: isMobile ? 'absolute' : 'relative',
         bottom: '20px',
         ...(!isMobile && {
-          // border: 'none',
           ['left']: '20px',
           top: '20px',
-          // borderRadius: '8px',
+          borderRadius: 'var(--radius-xl)',
         }),
       }}
-      theme={'light'}
+      theme={'dark'}
     >
       <div
-        className="logo"
+        className="logo sidebar-header"
         onClick={() => navigate('/')}
         style={{
           cursor: 'pointer',
+          padding: '20px',
+          borderBottom: '1px solid var(--glass-border)',
+          transition: 'all 0.3s ease',
+          textAlign: 'center',
         }}
       >
-        <img src={logoIcon} alt="Logo" style={{ marginLeft: '-5px', height: '40px' }} />
-
+        <div className="sidebar-logo">BW</div>
         {!showLogoApp && (
-          <img
-            src={logoText}
-            alt="Logo"
-            style={{
-              marginTop: '3px',
-              marginLeft: '10px',
-              height: '38px',
-            }}
-          />
+          <>
+            <div className="sidebar-title">BlueWitcher</div>
+            <div className="sidebar-subtitle">CRM Platform</div>
+          </>
         )}
       </div>
       <Menu
         items={items}
         mode="inline"
-        theme={'light'}
+        theme={'dark'}
         selectedKeys={[currentPath]}
+        className="nav-menu-interactive"
         style={{
           width: 256,
+          border: 'none',
+          background: 'transparent',
+          padding: '16px 0',
         }}
       />
     </Sider>

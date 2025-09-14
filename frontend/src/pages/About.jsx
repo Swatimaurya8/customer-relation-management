@@ -7,23 +7,21 @@ const About = () => {
   return (
     <Result
       status="info"
-      title={'IDURAR'}
-      subTitle={translate('Do you need help on customize of this app')}
+      title={'BlueWitcher CRM'}
+      subTitle={translate('Advanced business management platform')}
       extra={
         <>
           <p>
-            Website : <a href="https://www.idurarapp.com">www.idurarapp.com</a>{' '}
+            Platform : BlueWitcher CRM Business Management Suite
           </p>
           <p>
-            GitHub :{' '}
-            <a href="https://github.com/idurar/idurar-erp-crm">
-              https://github.com/idurar/idurar-erp-crm
-            </a>
+            Features : Invoice Management, Payment Processing, Customer Relations, Quote Management
           </p>
           <Button
             type="primary"
             onClick={() => {
-              window.open(`https://www.idurarapp.com/contact-us/`);
+              // Contact functionality can be added here
+              console.log('Contact BlueWitcher CRM support');
             }}
           >
             {translate('Contact us')}

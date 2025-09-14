@@ -1,5 +1,5 @@
 {
-  "name": "idurar-erp-crm",
+  "name": "bluewitcher-crm",
   "version": "4.1.0",
   "engines": {
     "node": "20.9.0",
@@ -17,6 +17,7 @@
     "currency.js": "2.0.4",
     "dayjs": "^1.11.10",
     "just-compare": "^2.3.0",
+    "nodemon": "^3.1.10",
     "react": "^18.3.1",
     "react-dom": "^18.2.0",
     "react-quill": "^2.0.0",
@@ -41,6 +42,7 @@
     "eslint-plugin-react": "^7.33.2",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.4",
-    "prettier": "3.1.0"
+    "prettier": "3.1.0",
+    "sharp": "^0.34.3"
   }
 }

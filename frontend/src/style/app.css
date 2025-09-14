@@ -2,6 +2,7 @@
 @import './partials/customAntd.css';
 @import './partials/layout.css';
 @import './partials/core.css';
+@import './partials/interactive-gui.css';
 
 @import './partials/auth.css';
 @import './partials/navigation.css';
